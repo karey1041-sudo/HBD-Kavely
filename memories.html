@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Memories 🤍</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom, #1c1c2e, #2a2a40);
+  color: white;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  font-size: 22px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #111;
+}
+
+nav a {
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a.active {
+  border-bottom: 2px solid pink;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.title h1 {
+  color: pink;
+  font-size: 40px;
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  background: pink;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+}
+
+/* CONTAINERS */
+.container {
+  padding: 20px;
+  position: relative;
+  width: 50%;
+}
+
+.left { left: 0; }
+.right { left: 50%; }
+
+/* CONTENT BOX */
+.content {
+  background: #111;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255,105,180,0.2);
+}
+
+.content h3 {
+  color: pink;
+}
+
+/* ICON */
+.icon {
+  position: absolute;
+  top: 20px;
+  width: 50px;
+  height: 50px;
+  background: #2a2a40;
+  border: 3px solid pink;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 45px;
+  font-size: 20px;
+  color: pink;
+}
+
+.left .icon { right: -25px; }
+.right .icon { left: -25px; }
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  margin: 40px;
+  color: pink;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  HAPPY BIRTHDAY KAVELY | WITH LOVE | FOREVER
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="ourstory.html">Our Story</a>
+  <a href="reasons.html">Reasons</a>
+  <a class="active">Memories</a>
+  <a href="note.html">Birthday Note</a>
+  <a href="surprise.html">Surprise</a>
+  <a href="foryou.html">For You</a>
+</nav>
+
+<div class="title">
+  <h1>♡ OUR MEMORIES ♡</h1>
+</div>
+
+<div class="timeline">
+
+  <div class="container left">
+    <div class="icon">🌙</div>
+    <div class="content">
+      <h3>LATE NIGHT TALKS</h3>
+      <p>Those late-night conversations that never felt long enough.  
+      We talked about anything and everything until we both got sleepy.</p>
+    </div>
+  </div>
+
+  <div class="container right">
+    <div class="icon">💼</div>
+    <div class="content">
+      <h3>DAILY COMPANY AFTER WORK</h3>
+      <p>No matter how tired you were after work,  
+      you still made time for me.  
+      Your “good evening” messages became the best part of my day.</p>
+    </div>
+  </div>
+
+  <div class="container left">
+    <div class="icon">🚶‍♂️</div>
+    <div class="content">
+      <h3>DAILY MEET UPS</h3>
+      <p>Those everyday meet-ups, even if they were short,  
+      meant the world to me.  
+      Every moment spent with you felt special.</p>
+    </div>
+  </div>
+
+  <div class="container right">
+    <div class="icon">📖</div>
+    <div class="content">
+      <h3>YOUR STORIES</h3>
+      <p>I love listening to your stories — your day, your thoughts, your dreams.  
+      It makes me feel like I know you more every single day.</p>
+    </div>
+  </div>
+
+  <div class="container left">
+    <div class="icon">😂</div>
+    <div class="content">
+      <h3>YOUR LAUGHTER</h3>
+      <p>Your laugh is my favorite sound.  
+      It can literally change my whole mood in a second.</p>
+    </div>
+  </div>
+
+  <div class="container right">
+    <div class="icon">💭</div>
+    <div class="content">
+      <h3>LITTLE THINGS I PICKED FROM YOU</h3>
+      <p>You’ve become a part of me in ways you don’t even notice.  
+      I now say “n mbayaa”, “in a few”, “helloo”… just like you.  
+      It’s cute how we influence each other.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  Every little moment with you is a memory I’ll always keep 🤍
+</div>
+
+</body>
+</html>

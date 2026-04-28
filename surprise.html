@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+<title>Surprise 🎁</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #0a0a0a;
+  color: white;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #111;
+}
+
+nav a {
+  padding: 15px 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #333;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #1c1c2e, #2a2a40);
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+  color: pink;
+}
+
+.hero p {
+  max-width: 600px;
+  font-size: 18px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: 1px solid pink;
+  color: pink;
+  background: transparent;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: pink;
+  color: black;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+  font-size: 14px;
+}
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom, #1c1c2e, #2a2a40);
+  color: white;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background: black;
+  padding: 20px;
+}
+
+/* TITLE */
+h1 {
+  color: pink;
+  margin-top: 50px;
+}
+
+/* BOX */
+.box {
+  background: #111;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(255,105,180,0.2);
+  line-height: 1.8;
+}
+
+/* BUTTON */
+button {
+  margin-top: 20px;
+  padding: 15px 25px;
+  border-radius: 20px;
+  border: none;
+  background: pink;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* HIDDEN MESSAGE */
+#gift {
+  display: none;
+  margin-top: 20px;
+  font-size: 18px;
+  color: pink;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  TO MORE WINS | WITH LOVE | FOREVER
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="ourstory.html">Our Story</a>
+  <a href="reasons.html">Reasons</a>
+  <a href="memories.html">Memories</a>
+  <a href="note.html">Birthday Note</a>
+  <a href="surprise.html">Surprise</a>
+</nav>
+
+<h1>♡ A LITTLE SURPRISE ♡</h1>
+
+<div class="box">
+<p>
+I remember when you shared your wishlist with me…<br><br>
+
+And I really wanted to give you everything on it.<br><br>
+
+Maybe I can’t do it all at once…<br>
+but this is just a start 🤍<br><br>
+
+I’ll keep showing up for you, little by little.
+</p>
+
+<button onclick="showGift()">Open Your Surprise 🎁</button>
+
+<p id="gift">
+Go check your gift 😏⚽
+</p>
+</div>
+
+<script>
+function showGift() {
+  document.getElementById("gift").style.display = "block";
+}
+</script>
+
+</body>
+</html>
